@@ -4,7 +4,7 @@
 
 // ----- NEW photos -----
 import img from "../assets/img1.png";
-import imgDark from "../assets/img-dark1.jpeg";
+import imgDark from "../assets/img-dark3.png";
 
 export default function HeroImage() {
   return (
