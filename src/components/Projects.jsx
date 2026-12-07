@@ -37,6 +37,21 @@ const projects = [
     tags: ["React", "Tailwind"],
     link: "https://dhananjaysharm1.netlify.app/",
   },
+  {
+    status: "In progress",
+    title: "AI Max Website",
+    about: "An AI-powered mock interview app. Pick a role (for example MERN Developer), and the AI asks interview questions one by one, scores each answer, and tells you how to improve.",
+    tags: ["React", "Tailwind","API","lanchin","express"],
+    link: "https://github.com/dhananjayshrama/AI-max",
+  },
+  {
+    status: "In progres",
+    title: "hidden-calculator",
+    about: "The app opens as a simple calculator. Data is stored on the device, so it works without an internet connection.",
+    tags: ["React", "Tailwind","express"],
+    link: "https://github.com/dhananjayshrama/hide-calculator",
+  },
+
 ];
 
 // duplicated so the loop never shows an empty gap
