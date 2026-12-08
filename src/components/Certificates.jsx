@@ -1,24 +1,28 @@
+import deloittePdf from "../assets/deloitte-certificate.pdf";
+import tataPdf from "../assets/tata-certificate.pdf";
+import drawingCert from "../assets/drawing-certificate.jpg";
+
 const certificates = [
   {
-    title: "Full Stack Web Development",
-    issuer: "Udemy",
-    date: "March 2025",
-    image: "",
-    link: "#",
+    title: "Deloitte Australia – Data Analytics Job Simulation",
+    issuer: "Forage",
+    date: "Month 2025",
+    image: deloittePdf,
+    link: deloittePdf,
   },
   {
-    title: "React Native Fundamentals",
-    issuer: "Coursera",
-    date: "July 2025",
-    image: "",
-    link: "#",
+    title: "Data Visualisation: Empowering Business with Effective Insights",
+    issuer: "Tata Group · Forage",
+    date: "Month 2025",
+    image: tataPdf,
+    link: tataPdf,
   },
   {
-    title: "Java and Spring Boot",
-    issuer: "NPTEL",
-    date: "October 2024",
-    image: "",
-    link: "#",
+    title: "1st Position – Drawing (National-Level Fest)",
+    issuer: "BIGCE Solapur × PsyFiSkills Eduverse",
+    date: "Month 2025",
+    image: drawingCert,
+    link: drawingCert,
   },
 ];
 
@@ -36,14 +40,21 @@ export default function Certificates() {
         {certificates.map((c) => (
           <article key={c.title} className="flex flex-col border border-line">
             <div className="aspect-[4/3] overflow-hidden border-b border-line bg-card">
-              {c.image && (
-                <img
-                  src={c.image}
-                  alt={`${c.title} certificate`}
-                  loading="lazy"
-                  className="h-full w-full object-cover"
-                />
-              )}
+              {c.image &&
+                (c.image.endsWith(".pdf") ? (
+                  <iframe
+                    src={`${c.image}#toolbar=0&navpanes=0&view=FitH`}
+                    title={`${c.title} certificate`}
+                    className="pointer-events-none h-full w-full"
+                  />
+                ) : (
+                  <img
+                    src={c.image}
+                    alt={`${c.title} certificate`}
+                    loading="lazy"
+                    className="h-full w-full object-cover"
+                  />
+                ))}
             </div>
 
             <div className="flex flex-1 flex-col gap-2.5 p-5">

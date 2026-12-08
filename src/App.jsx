@@ -10,7 +10,7 @@ import Contact from "./components/Contact";
 import { setupInk } from "./ink/setup";
 
 export default function App() {
-  // Start the ink effect once, after the toggle button is in the page.
+  // Start the ink effect once, after the toggle button is in the  page.
   useEffect(() => {
     setupInk();
   }, []);
