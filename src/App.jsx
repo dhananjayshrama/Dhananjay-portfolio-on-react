@@ -5,6 +5,7 @@ import InfoRow from "./components/InfoRow";
 import Education from "./components/Education";
 import Skills from "./components/Skills";
 import Projects from "./components/Projects";
+import Certificates from "./components/Certificates";
 import Contact from "./components/Contact";
 import { setupInk } from "./ink/setup";
 
@@ -22,6 +23,7 @@ export default function App() {
       <Education />
       <Skills />
       <Projects />
+      <Certificates />
       <Contact />
     </div>
   );

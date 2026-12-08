@@ -31,11 +31,11 @@ const projects = [
     link: "https://induproduction.netlify.app/",
   },
   {
-    status: "Completed",
+    status: "in progress",
     title: "Portfolio Website",
-    about: "Personal site built with React and Tailwind CSS.",
+    about: "client web side simple html,css, js.",
     tags: ["React", "Tailwind"],
-    link: "https://dhananjaysharm1.netlify.app/",
+    link: "https://akshaybalingaltext.netlify.app/",
   },
   {
     status: "In progress",
